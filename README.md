@@ -12,7 +12,7 @@ TextMate syntax grammar for the POORIA programming language.
 
 ## Grammar
 
-The `pooria.tmLanguage.json` file provides syntax highlighting
+The `syntaxes/pooria.tmLanguage.json` file provides syntax highlighting
 for POORIA source files.
 
 ## Usage
